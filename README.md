@@ -6,7 +6,7 @@ Nota dan slaid pembelajaran interaktif untuk Diploma Seni Kulinari, Kolej Vokasi
 
 | Kursus | Bab | Slaid | Nota |
 |---|---|---|---|
-| UHA4113 Basic Hospitality Marketing (Sem 4) | 3.0 Hospitality Marketing Mix (Minggu 6 hingga 9) | [uha4113/bab3-slaid.html](uha4113/bab3-slaid.html) | [uha4113/bab3-nota.html](uha4113/bab3-nota.html) |
+| UHA4113 Basic Hospitality Marketing (Sem 4) | 3.0 Hospitality Marketing Mix | [uha4113/bab3-slaid.html](uha4113/bab3-slaid.html) | [uha4113/bab3-nota.html](uha4113/bab3-nota.html) |
 
 Buka `index.html` untuk halaman utama.
 
